@@ -1,0 +1,61 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+.header{
+    background-color: rgb(12, 41, 54);
+    color: aliceblue;
+    text-align: center;
+    padding: 20px;
+}
+.nav{
+    background-color: rgb(8, 91, 146);
+    text-align: center;
+    padding: 11px;
+    color: rgb(11, 178, 207);
+}
+.nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+.nav a:hover{
+    text-decoration: underline;
+}
+.services{
+    background-color: burlywood;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
+.welcome{
+    background-color: aliceblue;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
+.card{
+    background-color: antiquewhite;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 3px;
+}
+.btn{
+    background-color: rgb(5, 62, 80);
+    color: aqua;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+.footer{
+    background-color: aliceblue;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 10px;
+     
+}

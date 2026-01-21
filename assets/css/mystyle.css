@@ -1,0 +1,54 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(178, 245, 245);
+}
+.form-container{
+    width: 400px;
+    background-color: rgb(195, 237, 240);
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgb(67, 149, 155);
+}
+.form-container h2{
+    text-align: center;
+    color: rgb(0, 0, 0);
+    margin-bottom: 20px
+}
+.form-container p{
+    text-align: center;
+    color: rgb(0, 0, 0);
+    margin-bottom: 20px;
+}
+.form-group{
+    margin-bottom: 15px;
+}
+.form-group label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.form-group input
+.form-group select
+.form-group textarea{
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.form-group textarea{
+    resize: none;
+    height: 80px;
+}
+.btn{
+    width: 100%;
+    background-color: rgb(202, 250, 253);
+    color: rgb(36, 173, 207);
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
